@@ -35,70 +35,6 @@ I'm an Information Technology undergraduate passionate about building practical,
 
 ---
 
-## Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**[After Hours Garage](https://github.com/dilekha2001/after-hours-garage)**
-
-Browser-based 3D racing game with car customization and AI rivals.
-
-`TypeScript` `React` `Three.js`
-
-</td>
-<td width="50%" valign="top">
-
-**[Midnight Museum](https://github.com/dilekha2001/midnight-museum)**
-
-Interactive browser-based gaming experience.
-
-`JavaScript` `React`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[Sri Lankan Flavor Assistant](https://github.com/dilekha2001/sl-flavor-agent)**
-
-AI-powered Sri Lankan recipe assistant with personalized recommendations.
-
-`Python` `Agentic AI` `RAG`
-
-</td>
-<td width="50%" valign="top">
-
-**[Hate Speech Detection](https://github.com/dilekha2001/-Hate-Speech-Detection-)**
-
-Sinhala-English code-mixed hate speech detection with emoji integration.
-
-`Python` `Deep Learning` `NLP`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[ParcelGO](https://github.com/PIU2003/delivery-service)**
-
-Microservices-based parcel delivery system.
-
-`Java` `Spring Boot` `MongoDB`
-
-</td>
-<td width="50%" valign="top">
-
-**[VitaLeaf](https://github.com/dilekha2001/vitaleaf-portfolio)**
-
-Web-based produce storefront and hospital directory.
-
-`PHP` `MySQL`
-
-</td>
-</tr>
-</table>
 
 ## Connect with Me
 
@@ -110,10 +46,6 @@ Web-based produce storefront and hospital directory.
 <img src="https://img.shields.io/badge/GitHub-30363D?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 </p>
-
-## 🤝 Connect with Me
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dilekha2001)
 
 ---
 
